@@ -1,0 +1,24 @@
+{
+  "stage": {
+    "name": "bedroom_door_approach",
+    "description": "Move from the bedroom spawn to the tile before exiting the bedroom.",
+    "target_x": 10,
+    "target_y": 2,
+    "target_map": 1,
+    "max_steps": 40,
+    "goal_reward": 14.0,
+    "step_penalty": -0.02,
+    "move_reward": 0.08,
+    "stall_penalty": -0.05,
+    "progress_reward": 0.6,
+    "regress_penalty": -0.3,
+    "off_map_penalty": -2.0,
+    "terminate_on_wrong_map": true
+  },
+  "timesteps": 100000,
+  "max_steps_override": null,
+  "state_timeout": 20.0,
+  "load_model": null,
+  "auto_load_previous_stage": false,
+  "early_stop_success_streak": 10
+}

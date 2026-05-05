@@ -1,0 +1,25 @@
+{
+  "stage": {
+    "name": "bedroom_exit_transition",
+    "description": "Step through the bedroom door and land on the first stable tile on the upstairs map.",
+    "target_x": 10,
+    "target_y": 2,
+    "target_map": 0,
+    "max_steps": 50,
+    "require_exact_position": false,
+    "goal_reward": 16.0,
+    "step_penalty": -0.02,
+    "move_reward": 0.08,
+    "stall_penalty": -0.05,
+    "progress_reward": 0.6,
+    "regress_penalty": -0.3,
+    "off_map_penalty": -2.0,
+    "terminate_on_wrong_map": false
+  },
+  "timesteps": 100000,
+  "max_steps_override": null,
+  "state_timeout": 20.0,
+  "load_model": "models\\ppo_firered_bedroom_door_approach",
+  "auto_load_previous_stage": true,
+  "early_stop_success_streak": 10
+}
